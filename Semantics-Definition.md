@@ -1,8 +1,6 @@
 The semantic definition is defined using the opposite arrow from the token definition: `-->`. The semantic definition name can be either the type name or the operation name prefixed with the type name and a dash: `type` or `type-operation`.
 
-The definition of a type is a series of **fields** separated by space. Each field can use the `$` as parameter. It can also call an operation o `$` (like the `$-operation`). If it is used directly, you only should call it on a token. If it is used through operation, you should only call it as an stack-top. If a field uses `'something'` it is a string. If it uses `[expr]` it is an set, where it can be empty or unitary. Multiple sets can be concatenated by juxtaposition, like `[expr][expr]`. Also a set can be returned by a $-operation.
-
-The definition of a operation is a series of statements, either checks or changes, separated by spaces. A check has the form of another operation call or set check ([*pos*][*value*]), the change has the form [*pos*]=*val*, where val can be another function call or set
+The definition of a type is a series of **fields** separated by space, each being a expression. The definition of a operation is a series of statements, either checks or changes, separated by spaces. A check is a expression, where falsy means it failed. The change has the form [*pos*]=*expression*.
 
 Expression
 ===========
