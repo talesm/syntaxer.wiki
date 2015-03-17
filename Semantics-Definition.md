@@ -10,10 +10,10 @@ An expression can be one of bellow (combination is possible):
 - *expression*|*expression* &ndash; set concatenation;
 - [] &ndash; empty set;
 - [*expression*] &ndash; unitary set;
-- \\*pos* &ndash; get value from position;
-- \\*pos*[*expression*] &ndash; the position of the *expression* in a set or 0;
+- \\*pos*\\ &ndash; get value from position;
+- \\*pos*[*expression*]\\ &ndash; the position of the *expression* in a set or 0;
 - $ &ndash; token value use;
-- $-*operation* &ndash; operation over parametrized stackvalue.
+- $*operation* &ndash; operation over parametrized stackvalue.
 
 Operation
 =========
